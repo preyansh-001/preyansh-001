@@ -64,9 +64,8 @@ I'm a **Computer Science & Engineering (CSE) student** with a strong passion for
 
 ## 🌐 Connect With Me
 
-* GitHub: https://github.com/YOUR_USERNAME
-* LinkedIn: Add your LinkedIn profile here
-* Email: [your-email@example.com](mailto:your-email@example.com)
+* GitHub: https://github.com/preyansh-001
+* Email: spriyansh469@gmail.com
 
 ---
 
